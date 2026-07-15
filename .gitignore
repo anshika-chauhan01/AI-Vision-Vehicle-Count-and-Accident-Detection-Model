@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+myenv/
+.env/
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyCharm
+.idea/
+
+# Deep learning / model artifacts
+*.pt
+*.pth
+*.onnx
+*.h5
+runs/
+
+# Dataset folders (custom)
+data/
+
+# Deep SORT checkpoints, logs, etc
+deep_sort/deep_sort/__pycache__/
+deep_sort/deep_sort/deep/__pycache__/
+deep_sort/deep_sort/sort/__pycache__/
+
+# General
+*.tmp
+*.cache
+venv312/
+venv312/*
